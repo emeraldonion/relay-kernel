@@ -42,3 +42,5 @@ jobs:
 
       - name: Publish draft release
         uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ env.BUILDNAME }}
